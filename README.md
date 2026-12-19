@@ -1,3 +1,65 @@
+<<<<<<< HEAD
+# Naam Gyan V2
+
+Naam Gyan generates name information with Gemini on every search. Birth date, time, and place are optional; provide all three to include an AI-estimated daily Rashi Fal. The application does not save searches, birth details, or AI results in a database, browser storage, or application files. Results are kept in page memory only while the page is open.
+
+## 1. Install
+
+Open the project folder in VS Code and run:
+
+```bash
+npm install
+```
+
+## 2. Create `.env`
+
+Copy `.env.example` to `.env` and set your AI key:
+
+```env
+PORT=5000
+CLIENT_ORIGIN=http://localhost:5173
+GEMINI_API_KEY=YOUR_KEY_HERE
+GEMINI_MODEL=gemini-3.5-flash-lite
+```
+
+Never commit `.env` or your API key.
+
+## 3. Run locally
+
+```bash
+npm run dev
+```
+
+Frontend:
+
+```text
+http://localhost:5173
+```
+
+Backend:
+
+```text
+http://localhost:5000
+```
+
+Health check:
+
+```text
+http://localhost:5000/api/health
+```
+
+For deployment, run the Express backend and set the frontend environment variable:
+
+```env
+VITE_API_URL=https://YOUR-BACKEND-URL/api
+```
+
+For local development, leave `VITE_API_URL` unset; the frontend automatically uses `http://localhost:5000/api`.
+
+## Privacy and AI behavior
+
+Every search, including the entered birth date, time, and place, is sent to Gemini to generate a fresh response; the app does not cache or persist it. The AI provider may process or retain requests under its own terms and privacy policy, which Naam Gyan cannot control. The Rashi is an AI estimate, and its daily reading is for entertainment only, not a precise birth chart or professional advice.
+=======
 # NaamKatha
 
 **NaamKatha** is a small, human-focused name discovery website.
@@ -205,3 +267,4 @@ NaamKatha/
 ## License
 
 You can use and modify this project for your own portfolio and learning.
+>>>>>>> 18757744e95580c42bdb57f4f35d577e72474271
